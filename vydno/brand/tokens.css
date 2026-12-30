@@ -1,0 +1,23 @@
+:root {
+  --blue: #1F45FF;        /* main accent, second line of every headline */
+  --blue-light: #7F9BFF;  /* the same accent on black */
+  --black: #08090C;
+  --graphite: #5B616B;    /* secondary text on white */
+  --line: #C9CED7;        /* dashed lines on white */
+  --steel: #DFE2E7;
+  --fog: #F2F3F5;         /* cards */
+  --white: #FFFFFF;
+
+  --font: "Onest", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --h1: clamp(46px, 8.2vw, 118px);
+  --h2: clamp(38px, 5.2vw, 74px);
+  --h3: 31px;
+  --lead: 22px;
+
+  --container: 1300px;
+  --radius-section: 28px;
+  --radius-card: 18px;
+  --radius-button: 14px;
+}
